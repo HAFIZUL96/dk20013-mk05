@@ -1,0 +1,31 @@
+/* General Settings */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+/* Dashboard Boxes */
+.dashboard-box {
+    min-height: 140px;
+    transition: 0.3s;
+}
+
+/* About Section */
+.about-section {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 576px) {
+    .about-section {
+        padding: 20px;
+    }
+}
